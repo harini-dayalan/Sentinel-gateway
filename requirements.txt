@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+presidio-analyzer
+presidio-anonymizer
+sdv
+spacy

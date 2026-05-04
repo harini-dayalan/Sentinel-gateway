@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0D0A1A;
+  --bg-secondary: #110E24;
+  --bg-card: #161230;
+  --bg-card-hover: #1C1740;
+  --bg-input: #0F0C20;
+  --border: rgba(167, 139, 250, 0.1);
+  --border-active: rgba(167, 139, 250, 0.3);
+  --accent: #A78BFA;
+  --accent-light: #C4B5FD;
+  --accent-dim: rgba(167, 139, 250, 0.12);
+  --accent-glow: rgba(167, 139, 250, 0.06);
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-muted: #4B5068;
+  --success: #5EEAD4;
+  --danger: #FB7185;
+  --info: #93C5FD;
+  --warning: #FBBF24;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(167,139,250,0.15); border-radius: 4px; }
+::selection { background: rgba(167,139,250,0.3); color: #fff; }
+
+@keyframes fadeIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+@keyframes slideUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+@keyframes pulse-dot { 0%,100% { opacity:1; } 50% { opacity:0.4; } }
+@keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0; } }
+
+.animate-fade { animation: fadeIn 0.35s ease-out forwards; }
+.animate-slide { animation: slideUp 0.45s ease-out forwards; }
